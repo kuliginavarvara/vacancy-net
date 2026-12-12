@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+models/
+models_tmp/
+*_tmp/
+data/vacancies.db
+.DS_Store

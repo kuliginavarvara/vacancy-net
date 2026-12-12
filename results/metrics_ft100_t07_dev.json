@@ -1,0 +1,118 @@
+{
+ "args": {
+  "model": "models/ft100",
+  "name": "ft100_t07",
+  "data": "data/labelstudio_all.json",
+  "splits": "data/splits.json",
+  "split": "dev",
+  "threshold": 0.7,
+  "frac": "",
+  "prompts": ""
+ },
+ "metrics": {
+  "strict": {
+   "skill": {
+    "precision": 0.956,
+    "recall": 0.943,
+    "f1": 0.949,
+    "tp": 580,
+    "fp": 27,
+    "fn": 35
+   },
+   "conditionals": {
+    "precision": 0.65,
+    "recall": 0.5,
+    "f1": 0.565,
+    "tp": 39,
+    "fp": 21,
+    "fn": 39
+   },
+   "experience": {
+    "precision": 0.833,
+    "recall": 0.938,
+    "f1": 0.882,
+    "tp": 15,
+    "fp": 3,
+    "fn": 1
+   },
+   "all": {
+    "precision": 0.926,
+    "recall": 0.894,
+    "f1": 0.91,
+    "tp": 634,
+    "fp": 51,
+    "fn": 75
+   },
+   "macro": {
+    "precision": 0.813,
+    "recall": 0.794,
+    "f1": 0.799
+   }
+  },
+  "lenient": {
+   "skill": {
+    "precision": 0.965,
+    "recall": 0.953,
+    "f1": 0.959,
+    "tp": 586,
+    "fp": 21,
+    "fn": 29
+   },
+   "conditionals": {
+    "precision": 0.867,
+    "recall": 0.667,
+    "f1": 0.754,
+    "tp": 52,
+    "fp": 8,
+    "fn": 26
+   },
+   "experience": {
+    "precision": 0.833,
+    "recall": 0.938,
+    "f1": 0.882,
+    "tp": 15,
+    "fp": 3,
+    "fn": 1
+   },
+   "all": {
+    "precision": 0.953,
+    "recall": 0.921,
+    "f1": 0.937,
+    "tp": 653,
+    "fp": 32,
+    "fn": 56
+   },
+   "macro": {
+    "precision": 0.888,
+    "recall": 0.853,
+    "f1": 0.865
+   }
+  }
+ },
+ "confusion": {
+  "skill": {
+   "skill": 588,
+   "conditionals": 1,
+   "experience": 0,
+   "—": 26
+  },
+  "conditionals": {
+   "skill": 0,
+   "conditionals": 53,
+   "experience": 0,
+   "—": 25
+  },
+  "experience": {
+   "skill": 0,
+   "conditionals": 0,
+   "experience": 15,
+   "—": 1
+  },
+  "—": {
+   "skill": 20,
+   "conditionals": 7,
+   "experience": 3,
+   "—": 0
+  }
+ }
+}

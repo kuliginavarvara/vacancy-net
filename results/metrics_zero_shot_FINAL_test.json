@@ -1,0 +1,118 @@
+{
+ "args": {
+  "model": "urchade/gliner_multi-v2.1",
+  "name": "zero_shot_FINAL",
+  "data": "data/labelstudio_all.json",
+  "splits": "data/splits.json",
+  "split": "test",
+  "threshold": 0.5,
+  "frac": "",
+  "prompts": ""
+ },
+ "metrics": {
+  "strict": {
+   "skill": {
+    "precision": 0.235,
+    "recall": 0.014,
+    "f1": 0.026,
+    "tp": 8,
+    "fp": 26,
+    "fn": 574
+   },
+   "conditionals": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 78
+   },
+   "experience": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 24,
+    "fn": 20
+   },
+   "all": {
+    "precision": 0.138,
+    "recall": 0.012,
+    "f1": 0.022,
+    "tp": 8,
+    "fp": 50,
+    "fn": 672
+   },
+   "macro": {
+    "precision": 0.078,
+    "recall": 0.005,
+    "f1": 0.009
+   }
+  },
+  "lenient": {
+   "skill": {
+    "precision": 0.382,
+    "recall": 0.022,
+    "f1": 0.042,
+    "tp": 13,
+    "fp": 21,
+    "fn": 569
+   },
+   "conditionals": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 78
+   },
+   "experience": {
+    "precision": 0.167,
+    "recall": 0.2,
+    "f1": 0.182,
+    "tp": 4,
+    "fp": 20,
+    "fn": 16
+   },
+   "all": {
+    "precision": 0.293,
+    "recall": 0.025,
+    "f1": 0.046,
+    "tp": 17,
+    "fp": 41,
+    "fn": 663
+   },
+   "macro": {
+    "precision": 0.183,
+    "recall": 0.074,
+    "f1": 0.075
+   }
+  }
+ },
+ "confusion": {
+  "skill": {
+   "skill": 13,
+   "conditionals": 0,
+   "experience": 3,
+   "—": 566
+  },
+  "conditionals": {
+   "skill": 0,
+   "conditionals": 0,
+   "experience": 0,
+   "—": 78
+  },
+  "experience": {
+   "skill": 0,
+   "conditionals": 0,
+   "experience": 4,
+   "—": 16
+  },
+  "—": {
+   "skill": 21,
+   "conditionals": 0,
+   "experience": 18,
+   "—": 0
+  }
+ }
+}

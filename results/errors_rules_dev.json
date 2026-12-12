@@ -1,0 +1,2774 @@
+[
+ {
+  "vacancy": 1,
+  "kind": "missed",
+  "label": "skill",
+  "text": "MidJourney",
+  "context": "работы над передовыми AI-технологиями, подобным ChatGPT или MidJourney . Мы разрабатываем и помогает дорабатывать продукты на осно"
+ },
+ {
+  "vacancy": 1,
+  "kind": "missed",
+  "label": "skill",
+  "text": "matplolib",
+  "context": " код, будет плюсом владение ML-библиотеками (numpy, pandas, matplolib, sklearn); 2. Хорошее знание SQL: агрегации, джойны, вложен"
+ },
+ {
+  "vacancy": 1,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Ипотека выгоднее для каждого сотрудника",
+  "context": " 3. Современные рабочие места и программное обеспечение; 4. Ипотека выгоднее для каждого сотрудника и льготные условия кредитования; 5. Бесплатная подписка Сбе"
+ },
+ {
+  "vacancy": 1,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготные условия кредитования",
+  "context": "е обеспечение; 4. Ипотека выгоднее для каждого сотрудника и льготные условия кредитования; 5. Бесплатная подписка СберПрайм+; 6. Скидки на продукты к"
+ },
+ {
+  "vacancy": 1,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Скидки на продукты компаний-партнеров",
+  "context": "условия кредитования; 5. Бесплатная подписка СберПрайм+; 6. Скидки на продукты компаний-партнеров: Okko, Сбер Маркет, Delivery Club, Самокат, Сбер Еаптека и "
+ },
+ {
+  "vacancy": 1,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготное страхование для близких",
+  "context": "lub, Самокат, Сбер Еаптека и другие; 7. ДМС с первого дня и льготное страхование для близких; 8. Корпоративная пенсионная программа; 9. Обучение за счет"
+ },
+ {
+  "vacancy": 1,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Скидки на отдых",
+  "context": "ссионалов и получить вознаграждение до 100 тыс. рублей; 11. Скидки на отдых в лучшем в мире курортном комплексе «Mriya Resort & SPA»."
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": " новую R&D AI команду ищем Разработчика в области машинного обучения, Deep Learning и больших данных для работы над передовыми A"
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ателями и Data-Scientist’ами, интеграцией моделей машинного обучения в промышленную инфраструктуру, разработкой микросервисов и "
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "P ML-сервисов 4. Интеграция и оптимизация моделей машинного обучения в промышленную инфраструктуру с использованием Python 5. Ра"
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Hadoop",
+  "context": "апросы, оконные функции, индексы и оптимизация запросов; 3. Опыт работы с Hadoop, Apache Spark, Hive, Apache Kafka, опыт разработки микросер"
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "Скидки",
+  "context": "условия кредитования; 5. Бесплатная подписка СберПрайм+; 6. Скидки на продукты компаний-партнеров: Okko, Сбер Маркет, Delivery"
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "страхование",
+  "context": "кат, Сбер Еаптека и другие; 7. ДМС с первого дня и льготное страхование для близких; 8. Корпоративная пенсионная программа; 9. Обуч"
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "Обучение",
+  "context": "ание для близких; 8. Корпоративная пенсионная программа; 9. Обучение за счет Компании: онлайн курсы в Виртуальной школе Сбера и "
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "ртуальной школе Сбера и неограниченный доступ к библиотеке, обучение в Корпоративном университете, тренинги, митапы и возможност"
+ },
+ {
+  "vacancy": 1,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "Скидки",
+  "context": "ссионалов и получить вознаграждение до 100 тыс. рублей; 11. Скидки на отдых в лучшем в мире курортном комплексе «Mriya Resort "
+ },
+ {
+  "vacancy": 4,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Spark Streaming",
+  "context": ": Для разработки: Python, Oracle PL/SQL, PostgreSQL, Spark, Spark Streaming, Impala/Hive, Kafka, Airflow, Flask/FastAPI, Redis; Для орг"
+ },
+ {
+  "vacancy": 4,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "овать и поддерживать пайплайны обработки данных и машинного обучения; Реализовывать высокопроизводительные процедуры расчета вит"
+ },
+ {
+  "vacancy": 4,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Spark",
+  "context": ": Для разработки: Python, Oracle PL/SQL, PostgreSQL, Spark, Spark Streaming, Impala/Hive, Kafka, Airflow, Flask/FastAPI, Redi"
+ },
+ {
+  "vacancy": 4,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "ML",
+  "context": "сшее техническое образование; Опыт работы в качестве Data / ML Engineer или аналитика-разработчика; Опыт в создании высоко"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "удаленный формат работы",
+  "context": " с перспективой повышения уровня, премирование; гибридный / удаленный формат работы; гибкое начало рабочего дня (с 8.00 до 11.00). Чем предстои"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "service-per-model",
+  "context": "я нейронных сетей с различными архитектурами; вывод системы service-per-model/service-per-models в прод и встраивание таких сервисов в ар"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "service-per-models",
+  "context": "с различными архитектурами; вывод системы service-per-model/service-per-models в прод и встраивание таких сервисов в архитектуру Linkage; "
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Linkage",
+  "context": "er-models в прод и встраивание таких сервисов в архитектуру Linkage; проектирование, разработка и оптимизация конвейеров для сб"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 5 лет",
+  "context": "й в production. Мы ожидаем, что у вас есть: опыт с Python 3 от 5 лет (основные концепции и низкоуровневые реализации) и основным"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "REST API",
+  "context": "лгоритмов и опыт применения их на практике; опыт разработки REST API; Знание и опыт работы с различными базами данных, такими ка"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "asyncio",
+  "context": "ция и манипулирование данными; опыт асинхронной разработки (asyncio); опыт работы с базовыми структурами данных и алгоритмами, "
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "p-value",
+  "context": "остоятельного сбора и обработки данных; понимание что такое p-value и умение проверять статистические гипотезы; наличие успешно"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "GraphQL",
+  "context": "ми, такими как Apache Spark и Apache Airflow; опыт работы с GraphQL; опыт работы с NoSQL базами (Redis\\Cassandra\\MongoDB); пони"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Stream Processing",
+  "context": " NoSQL базами (Redis\\Cassandra\\MongoDB); понимание принципа Stream Processing, опыт работы с (Kafka\\ksqldb, Celery, RabbitMQ\\Redis); опыт"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "ksqldb",
+  "context": " понимание принципа Stream Processing, опыт работы с (Kafka\\ksqldb, Celery, RabbitMQ\\Redis); опыт работы с контейнеризацией Do"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Celery",
+  "context": "ие принципа Stream Processing, опыт работы с (Kafka\\ksqldb, Celery, RabbitMQ\\Redis); опыт работы с контейнеризацией Docker\\Kub"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "RabbitMQ",
+  "context": "ипа Stream Processing, опыт работы с (Kafka\\ksqldb, Celery, RabbitMQ\\Redis); опыт работы с контейнеризацией Docker\\Kubernetes; о"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "OSI",
+  "context": "х приложений; опыт работы с Unix-системами; понимание сети (OSI, балансировка нагрузки, обратный прокси nginx, HTTP); знани"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "nginx",
+  "context": "понимание сети (OSI, балансировка нагрузки, обратный прокси nginx, HTTP); знание паттернов и принципов проектирования (ООП, S"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "HTTP",
+  "context": "ие сети (OSI, балансировка нагрузки, обратный прокси nginx, HTTP); знание паттернов и принципов проектирования (ООП, SOLID, "
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "ООП",
+  "context": " nginx, HTTP); знание паттернов и принципов проектирования (ООП, SOLID, DDD/Clear arch и т.д.); приветствуется опыт гибкой "
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "SOLID",
+  "context": "x, HTTP); знание паттернов и принципов проектирования (ООП, SOLID, DDD/Clear arch и т.д.); приветствуется опыт гибкой разрабо"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DDD",
+  "context": "); знание паттернов и принципов проектирования (ООП, SOLID, DDD/Clear arch и т.д.); приветствуется опыт гибкой разработки ("
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Clear arch",
+  "context": "нание паттернов и принципов проектирования (ООП, SOLID, DDD/Clear arch и т.д.); приветствуется опыт гибкой разработки (Scrum/Kanba"
+ },
+ {
+  "vacancy": 5,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Argo Workflows",
+  "context": "ботки (Scrum/Kanban). Hadoop (pyspark, hive, hdfs). MLFlow, Argo Workflows, Airflow, JupyterHub, K8s.​​​​"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": " и роли в процессе и многое другое. Мы предлагаем: работу в IT аккредитованной Министерством цифрового развития РФ компани"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "BIG DATA",
+  "context": "идентом Сколково; интересные проекты, передовые технологии (BIG DATA/AI), возможность влиять на продукт; максимальную самостояте"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыта работы с перспективой повышения уровня",
+  "context": "окачать скиллы; достойную заработную плату в зависимости от опыта работы с перспективой повышения уровня, премирование; гибридный / удаленный формат работы; гибкое "
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "гибридный",
+  "context": "опыта работы с перспективой повышения уровня, премирование; гибридный / удаленный формат работы; гибкое начало рабочего дня (с 8."
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "удаленный",
+  "context": " с перспективой повышения уровня, премирование; гибридный / удаленный формат работы; гибкое начало рабочего дня (с 8.00 до 11.00)"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ержка нейронных сетей для решения различных задач машинного обучения и искусственного интеллекта; создание и обслуживание баз да"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "граммирование на Python для реализации алгоритмов машинного обучения, обработки данных и автоматизации задач; разработка и настр"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "труктора нейросетей, предоставляющего возможность создания, обучения и тестирования нейронных сетей с различными архитектурами; "
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "; решать бизнес-задачи с помощью анализа данных и машинного обучения; проводить поиск, выгрузку, статистический анализ и обработ"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "и обработку данных; строить и валидировать модели машинного обучения; участвовать во внедрении DS-решений в бизнес-процессы; раз"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "REST",
+  "context": "лгоритмов и опыт применения их на практике; опыт разработки REST API; Знание и опыт работы с различными базами данных, таким"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "API",
+  "context": "тмов и опыт применения их на практике; опыт разработки REST API; Знание и опыт работы с различными базами данных, такими ка"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с различными базами данных",
+  "context": "именения их на практике; опыт разработки REST API; Знание и опыт работы с различными базами данных, такими как MySQL, PostgreSQL, MongoDB, или NoSQL.интеграци"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с базовыми структурами данных и алгоритмами",
+  "context": "пулирование данными; опыт асинхронной разработки (asyncio); опыт работы с базовыми структурами данных и алгоритмами, временная и пространственная сложность, оценка; умение пис"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ктов с использованием технологий анализа данных и машинного обучения; Знание основных алгоритмов обработки данных и предобработк"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с инструментами для создания и управления ETL-процессами",
+  "context": "ческое образование; опыт разработки архитектуры ML моделей; опыт работы с инструментами для создания и управления ETL-процессами, такими как Apache Spark и Apache Airflow; опыт работы с Gr"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с GraphQL",
+  "context": "я ETL-процессами, такими как Apache Spark и Apache Airflow; опыт работы с GraphQL; опыт работы с NoSQL базами (Redis\\Cassandra\\MongoDB); пони"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с NoSQL базами (Redis\\Cassandra\\MongoDB)",
+  "context": "и как Apache Spark и Apache Airflow; опыт работы с GraphQL; опыт работы с NoSQL базами (Redis\\Cassandra\\MongoDB); понимание принципа Stream Processing, опыт работы с (Kafka"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с (Kafka\\ksqldb",
+  "context": "s\\Cassandra\\MongoDB); понимание принципа Stream Processing, опыт работы с (Kafka\\ksqldb, Celery, RabbitMQ\\Redis); опыт работы с контейнеризацией Do"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с контейнеризацией Docker\\Kubernetes",
+  "context": "sing, опыт работы с (Kafka\\ksqldb, Celery, RabbitMQ\\Redis); опыт работы с контейнеризацией Docker\\Kubernetes; опыт проектирования программного обеспечения; опыт написан"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с Unix-системами",
+  "context": "рат; знание принципов разработки масштабируемых приложений; опыт работы с Unix-системами; понимание сети (OSI, балансировка нагрузки, обратный прокс"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Argo",
+  "context": "ботки (Scrum/Kanban). Hadoop (pyspark, hive, hdfs). MLFlow, Argo Workflows, Airflow, JupyterHub, K8s.​​​​"
+ },
+ {
+  "vacancy": 5,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Workflows",
+  "context": " (Scrum/Kanban). Hadoop (pyspark, hive, hdfs). MLFlow, Argo Workflows, Airflow, JupyterHub, K8s.​​​​"
+ },
+ {
+  "vacancy": 28,
+  "kind": "missed",
+  "label": "experience",
+  "text": "не менее 1 года",
+  "context": "Требования: Опыт в части обработки и моделирования данных - не менее 1 года; Понимание и опыт практического применения алгоритмов машин"
+ },
+ {
+  "vacancy": 28,
+  "kind": "missed",
+  "label": "experience",
+  "text": "более 1 года",
+  "context": "гистическая регрессии и т.д.); Опыт программирования Python более 1 года; Опыт работы с базами данных Hadoop\\Spark; Знание SQL. Усло"
+ },
+ {
+  "vacancy": 28,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Бесплатный фитнес-зал",
+  "context": "м направлении; Дружный и высококвалифицированный коллектив; Бесплатный фитнес-зал, настольные игры на этажах; Достойная заработная плата (окл"
+ },
+ {
+  "vacancy": 28,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "страхование от несчастных случаев",
+  "context": "рабочие места и программное обеспечение; ДМС с первого дня, страхование от несчастных случаев, социальные гарантии, корпоративные мероприятия; Комфортный"
+ },
+ {
+  "vacancy": 28,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "имание и опыт практического применения алгоритмов машинного обучения: нейронные сети, композиционные алгоритмы (случайный лес, г"
+ },
+ {
+  "vacancy": 28,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с базами данных Hadoop\\Spark",
+  "context": "грессии и т.д.); Опыт программирования Python более 1 года; Опыт работы с базами данных Hadoop\\Spark; Знание SQL. Условия: Уникальные масштабные проекты, работа"
+ },
+ {
+  "vacancy": 28,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "страхование",
+  "context": "рабочие места и программное обеспечение; ДМС с первого дня, страхование от несчастных случаев, социальные гарантии, корпоративные м"
+ },
+ {
+  "vacancy": 35,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 2-ух лет",
+  "context": ", МГУ). Требования: техническое образование, опыт работы DS от 2-ух лет; владение стандартным набором python-библиотек для ML; опыт"
+ },
+ {
+  "vacancy": 35,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы DS от 2-ух лет",
+  "context": " (Сколтех, МФТИ, МГУ). Требования: техническое образование, опыт работы DS от 2-ух лет; владение стандартным набором python-библиотек для ML; опыт"
+ },
+ {
+  "vacancy": 40,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Data Driven",
+  "context": "тельных систем и Next Best Action - построение предиктивных Data Driven сервисов для клиентов - построение AutoML решений для макси"
+ },
+ {
+  "vacancy": 40,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 1 года",
+  "context": "ематическая подготовка - опыт работы в области Data Science от 1 года - хорошее знание алгоритмов машинного обучения - Python, би"
+ },
+ {
+  "vacancy": 40,
+  "kind": "missed",
+  "label": "skill",
+  "text": "UDF",
+  "context": "T. Как преимущество: - знание Spark, PySpark, использование UDF, особенности написания кода для стека Hadoop - знание особе"
+ },
+ {
+  "vacancy": 40,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "для принятия решений на основе данных, аналитики, машинного обучения и искусственного интеллекта. Примеры задач: выдвигать и про"
+ },
+ {
+  "vacancy": 40,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучении",
+  "context": "ества банка, которое всегда в курсе всех новинок в машинном обучении и готово ими поделиться. Требования: - отличная математичес"
+ },
+ {
+  "vacancy": 40,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы в области Data Science от 1 года - хорошее знание алгоритмо",
+  "context": "елиться. Требования: - отличная математическая подготовка - опыт работы в области Data Science от 1 года - хорошее знание алгоритмов машинного обучения - Python, библиотеки для работы с ML - "
+ },
+ {
+  "vacancy": 40,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ata Science от 1 года - хорошее знание алгоритмов машинного обучения - Python, библиотеки для работы с ML - знание SQL - пониман"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "batch-processing",
+  "context": "огласованности для обеспечения исполнения моделей в режимах batch-processing и NRT; - обработка новых источников данных; - разработка се"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "NRT",
+  "context": "обеспечения исполнения моделей в режимах batch-processing и NRT; - обработка новых источников данных; - разработка сервисов"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Postgres",
+  "context": "рвисной архитектуры реализация логики обработки данных в БД Postgres (PL/pgSQL) и Greenplum организация интеграций с Централизов"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "PL/pgSQL",
+  "context": "хитектуры реализация логики обработки данных в БД Postgres (PL/pgSQL) и Greenplum организация интеграций с Централизованным ХД ("
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "RabbitMQ",
+  "context": "MLOps): Bitbucket, Nexus, Jenkins брокеры сообщений: Kafka, RabbitMQ ML System Design (от этапа scope refinement до модульного д"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DB",
+  "context": "ребований к произвольному элементу data-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs OLAP "
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "dim",
+  "context": " к произвольному элементу data-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs OLAP продвинуты"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "lkp",
+  "context": "роизвольному элементу data-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs OLAP продвинутый ур"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "fact",
+  "context": "вольному элементу data-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs OLAP продвинутый уровень"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "table",
+  "context": "ому элементу data-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs OLAP продвинутый уровень SQL ("
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DDS",
+  "context": "менту data-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs OLAP продвинутый уровень SQL (DDL, "
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "data mart",
+  "context": "a-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs OLAP продвинутый уровень SQL (DDL, DML, DCL, TCL +"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DDL",
+  "context": ", DDS/ODS, data mart) OLTP vs OLAP продвинутый уровень SQL (DDL, DML, DCL, TCL + диалекты T-SQL, PL/SQL, PL/pgSQL) SMP СУБД"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DML",
+  "context": "/ODS, data mart) OLTP vs OLAP продвинутый уровень SQL (DDL, DML, DCL, TCL + диалекты T-SQL, PL/SQL, PL/pgSQL) SMP СУБД: MS "
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DCL",
+  "context": " data mart) OLTP vs OLAP продвинутый уровень SQL (DDL, DML, DCL, TCL + диалекты T-SQL, PL/SQL, PL/pgSQL) SMP СУБД: MS SQL S"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "TCL",
+  "context": " mart) OLTP vs OLAP продвинутый уровень SQL (DDL, DML, DCL, TCL + диалекты T-SQL, PL/SQL, PL/pgSQL) SMP СУБД: MS SQL Server"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "PL/pgSQL",
+  "context": "й уровень SQL (DDL, DML, DCL, TCL + диалекты T-SQL, PL/SQL, PL/pgSQL) SMP СУБД: MS SQL Server, MySQL, Oracle, PostgreSQL и др. M"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "MS SQL Server",
+  "context": "DML, DCL, TCL + диалекты T-SQL, PL/SQL, PL/pgSQL) SMP СУБД: MS SQL Server, MySQL, Oracle, PostgreSQL и др. MPP СУБД: Teradata, Greenp"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Teradata",
+  "context": "Д: MS SQL Server, MySQL, Oracle, PostgreSQL и др. MPP СУБД: Teradata, Greenplum и др. опыт обработки больших объемов данных и ра"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Apache NiFi",
+  "context": "ли нормализация БД (3 НФ) знание ETL/ELT + ETL-инструменты: Apache NiFi/Airflow, Ab Initio, Informatica и др. знание ЯП Python: фун"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Ab Initio",
+  "context": " НФ) знание ETL/ELT + ETL-инструменты: Apache NiFi/Airflow, Ab Initio, Informatica и др. знание ЯП Python: функциональный подход,"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Informatica",
+  "context": " ETL/ELT + ETL-инструменты: Apache NiFi/Airflow, Ab Initio, Informatica и др. знание ЯП Python: функциональный подход, ООП, библиот"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "ООП",
+  "context": " Informatica и др. знание ЯП Python: функциональный подход, ООП, библиотеки для анализа данных, WEB-фреймворки (Flask, Djan"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "WEB-фреймворки",
+  "context": " функциональный подход, ООП, библиотеки для анализа данных, WEB-фреймворки (Flask, Django и др.) ключевые архитектурные парадигмы пост"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DDS",
+  "context": "урные парадигмы построения детального слоя хранилищ данных (DDS DWH), а именно Star/Snowflake Schema, Data Vault 1.0/2.0, A"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Star",
+  "context": "троения детального слоя хранилищ данных (DDS DWH), а именно Star/Snowflake Schema, Data Vault 1.0/2.0, Anchor Modelling логи"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Snowflake Schema",
+  "context": "ия детального слоя хранилищ данных (DDS DWH), а именно Star/Snowflake Schema, Data Vault 1.0/2.0, Anchor Modelling логирование основных "
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Data Vault 1.0/2.0",
+  "context": " хранилищ данных (DDS DWH), а именно Star/Snowflake Schema, Data Vault 1.0/2.0, Anchor Modelling логирование основных событий в БД, в том "
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Anchor Modelling",
+  "context": "S DWH), а именно Star/Snowflake Schema, Data Vault 1.0/2.0, Anchor Modelling логирование основных событий в БД, в том числе для выстраив"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "key-value",
+  "context": "ание фундаментальных различий основных видов NoSQL-решений: key-value, column-oriented, document-oriented, graph опыт работы с No"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "column-oriented",
+  "context": "ентальных различий основных видов NoSQL-решений: key-value, column-oriented, document-oriented, graph опыт работы с NoSQL-решениями: Mo"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "document-oriented",
+  "context": "й основных видов NoSQL-решений: key-value, column-oriented, document-oriented, graph опыт работы с NoSQL-решениями: MongoDB, Elasticsearc"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "graph",
+  "context": "SQL-решений: key-value, column-oriented, document-oriented, graph опыт работы с NoSQL-решениями: MongoDB, Elasticsearch, Fire"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Firebase",
+  "context": "raph опыт работы с NoSQL-решениями: MongoDB, Elasticsearch, Firebase, Redis, Cassandra, Vertica, ClickHouse, Neo4j и др. файловы"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Vertica",
+  "context": "ениями: MongoDB, Elasticsearch, Firebase, Redis, Cassandra, Vertica, ClickHouse, Neo4j и др. файловые системы и объектные храни"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Neo4j",
+  "context": "ticsearch, Firebase, Redis, Cassandra, Vertica, ClickHouse, Neo4j и др. файловые системы и объектные хранилища: HDFS, S3. Усл"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки на продукты банка и компаний-партнеров",
+  "context": "ли проект при желании программы лояльности для сотрудников: скидки на продукты банка и компаний-партнеров, льготные условия кредитования материальная помощь и социал"
+ },
+ {
+  "vacancy": 41,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготные условия кредитования",
+  "context": "сотрудников: скидки на продукты банка и компаний-партнеров, льготные условия кредитования материальная помощь и социальная поддержка корпоративная пе"
+ },
+ {
+  "vacancy": 41,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "pipeline",
+  "context": "ификация требований к произвольному элементу data-ландшафта pipeline, DB, DWH (dim/lkp/fact/table, DDS/ODS, data mart) OLTP vs O"
+ },
+ {
+  "vacancy": 41,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "MS SQL",
+  "context": "DML, DCL, TCL + диалекты T-SQL, PL/SQL, PL/pgSQL) SMP СУБД: MS SQL Server, MySQL, Oracle, PostgreSQL и др. MPP СУБД: Teradata,"
+ },
+ {
+  "vacancy": 41,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Apache",
+  "context": "ли нормализация БД (3 НФ) знание ETL/ELT + ETL-инструменты: Apache NiFi/Airflow, Ab Initio, Informatica и др. знание ЯП Python"
+ },
+ {
+  "vacancy": 41,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Data Vault",
+  "context": " хранилищ данных (DDS DWH), а именно Star/Snowflake Schema, Data Vault 1.0/2.0, Anchor Modelling логирование основных событий в БД"
+ },
+ {
+  "vacancy": 41,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с NoSQL-решениями",
+  "context": "шений: key-value, column-oriented, document-oriented, graph опыт работы с NoSQL-решениями: MongoDB, Elasticsearch, Firebase, Redis, Cassandra, Vertic"
+ },
+ {
+  "vacancy": 41,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "оддержать твои инициативы и поделиться опытом конференции и обучение на корпоративных курсах за наш счёт отличная ДМС, включая н"
+ },
+ {
+  "vacancy": 41,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "ли проект при желании программы лояльности для сотрудников: скидки на продукты банка и компаний-партнеров, льготные условия кр"
+ },
+ {
+  "vacancy": 45,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "корпоративные фитнес залы",
+  "context": "ес мероприятия. Для сотрудников Корпорации на площадке есть корпоративные фитнес залы, залы для занятия йоги, SPA центы и массажные кабинеты. На "
+ },
+ {
+  "vacancy": 45,
+  "kind": "missed",
+  "label": "skill",
+  "text": "лин регрессия",
+  "context": "сновных ML-библиотек (catboost, lightgbm, xgboost, prophet, лин регрессия, k-means, DBSCAN); SQL на экспертном уровне (умение оптимиз"
+ },
+ {
+  "vacancy": 45,
+  "kind": "missed",
+  "label": "skill",
+  "text": "k-means",
+  "context": "иотек (catboost, lightgbm, xgboost, prophet, лин регрессия, k-means, DBSCAN); SQL на экспертном уровне (умение оптимизировать з"
+ },
+ {
+  "vacancy": 45,
+  "kind": "missed",
+  "label": "skill",
+  "text": "STT",
+  "context": "бучения на табличных данных; Разработка и улучшение моделей STT, работа с текстом (NLP модели) (как преимущество); Расчёт б"
+ },
+ {
+  "vacancy": 45,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": " областях: от диджитал-маркетинга до разработки собственных IT-решений и стратегического консалтинга. Предлагаем вам стать"
+ },
+ {
+  "vacancy": 45,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "стижения результата Подготовка витрин для моделей машинного обучения; Разработка моделей машинного обучения на табличных данных;"
+ },
+ {
+  "vacancy": 45,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ля моделей машинного обучения; Разработка моделей машинного обучения на табличных данных; Разработка и улучшение моделей STT, ра"
+ },
+ {
+  "vacancy": 60,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 2 лет",
+  "context": "но математическое/ ИТ / экономика / статистика; Опыт работы от 2 лет; Знание: SQL (Oracle syntax), Machine Learning (Supervised)"
+ },
+ {
+  "vacancy": 60,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Oracle syntax",
+  "context": " экономика / статистика; Опыт работы от 2 лет; Знание: SQL (Oracle syntax), Machine Learning (Supervised) Python stack for Data Scien"
+ },
+ {
+  "vacancy": 60,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Supervised",
+  "context": "ты от 2 лет; Знание: SQL (Oracle syntax), Machine Learning (Supervised) Python stack for Data Science, MS Excel pandas, numpy skle"
+ },
+ {
+  "vacancy": 60,
+  "kind": "missed",
+  "label": "skill",
+  "text": "MS Excel",
+  "context": "achine Learning (Supervised) Python stack for Data Science, MS Excel pandas, numpy sklearn / XGBoost or LightGBM; Кластеризация/"
+ },
+ {
+  "vacancy": 60,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы от 2 лет",
+  "context": "ее, желательно математическое/ ИТ / экономика / статистика; Опыт работы от 2 лет; Знание: SQL (Oracle syntax), Machine Learning (Supervised)"
+ },
+ {
+  "vacancy": 60,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Oracle",
+  "context": " экономика / статистика; Опыт работы от 2 лет; Знание: SQL (Oracle syntax), Machine Learning (Supervised) Python stack for Dat"
+ },
+ {
+  "vacancy": 60,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Excel",
+  "context": "ine Learning (Supervised) Python stack for Data Science, MS Excel pandas, numpy sklearn / XGBoost or LightGBM; Кластеризация/"
+ },
+ {
+  "vacancy": 60,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "ий по улучшению бизнес-процессов. Мы предлагаем: Постоянное обучение новейшим программам и развитие сотрудников; Отличную команд"
+ },
+ {
+  "vacancy": 72,
+  "kind": "missed",
+  "label": "skill",
+  "text": "R",
+  "context": " Опыт работы с одним из скриптовых языков для исследований (R\\Python). Опыт работы с СУБД, например PostgreSQL, Oracle, в"
+ },
+ {
+  "vacancy": 72,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготы",
+  "context": "IT компаний Минцифры, и на сотрудников распространяются все льготы и отсрочки, предполагаемые законами РФ. Расширенная програм"
+ },
+ {
+  "vacancy": 72,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Расширенная программа ДМС",
+  "context": "раняются все льготы и отсрочки, предполагаемые законами РФ. Расширенная программа ДМС после испытательного срока. Возможность работать из дома ил"
+ },
+ {
+  "vacancy": 72,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Возможность работать из дома",
+  "context": "и РФ. Расширенная программа ДМС после испытательного срока. Возможность работать из дома или в современном офисе. Гибкий график работы после испытат"
+ },
+ {
+  "vacancy": 72,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с одним из скриптовых языков для исследований (R\\Python)",
+  "context": "ов, методов интеллектуального анализа данных (data science) Опыт работы с одним из скриптовых языков для исследований (R\\Python). Опыт работы с СУБД, например PostgreSQL, Oracle, включая р"
+ },
+ {
+  "vacancy": 72,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с СУБД",
+  "context": "ы с одним из скриптовых языков для исследований (R\\Python). Опыт работы с СУБД, например PostgreSQL, Oracle, включая разработку архитектур"
+ },
+ {
+  "vacancy": 72,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы в Linux и Windows",
+  "context": "ектуры базы (проект может быть небольшим). Можно в команде. Опыт работы в Linux и Windows. Запуск задач по расписанию. Опыт разработки web API. Опыт "
+ },
+ {
+  "vacancy": 72,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы работы на промышленных предприятиях",
+  "context": "и web API. Опыт Git. Уверенная работа в Excel Будет плюсом: Опыт работы работы на промышленных предприятиях. Технический английский. Общее представление о разработке в"
+ },
+ {
+  "vacancy": 72,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы в Docker",
+  "context": "е представление о разработке веб-интерфейсов пользователей. Опыт работы в Docker. Опыт совместной работы с другими программистами. Условия: "
+ },
+ {
+  "vacancy": 72,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": " пакет по ТК. Организация состоит в реестре аккредитованных IT компаний Минцифры, и на сотрудников распространяются все ль"
+ },
+ {
+  "vacancy": 72,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ДМС",
+  "context": "отсрочки, предполагаемые законами РФ. Расширенная программа ДМС после испытательного срока. Возможность работать из дома ил"
+ },
+ {
+  "vacancy": 87,
+  "kind": "missed",
+  "label": "skill",
+  "text": "SLA",
+  "context": "роизводстве Разрабатывать решения с учетом производственных SLA: низкая задержка/высокая пропускная способность. Требования"
+ },
+ {
+  "vacancy": 87,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "удаленная работа",
+  "context": " до конца и показать результат. Условия: Работа в офисе или удаленная работа; Расширенная ДМС с первого рабочего дня; Оплата профильных "
+ },
+ {
+  "vacancy": 87,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Расширенная ДМС",
+  "context": "ть результат. Условия: Работа в офисе или удаленная работа; Расширенная ДМС с первого рабочего дня; Оплата профильных конференций, курс"
+ },
+ {
+  "vacancy": 87,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки на изучение английского",
+  "context": "курсов, профессиональной литературы; Партнерские программы (скидки на изучение английского языка Skyeng, частичная компенсация психологической помощи "
+ },
+ {
+  "vacancy": 87,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Core",
+  "context": "ложением работает много команд, в том числе наша команда ML Core. Мы развиваем персонализацию, на базе которой строится тот "
+ },
+ {
+  "vacancy": 87,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с ML инфраструктурой",
+  "context": "MLOps'а ML команд или желание развиваться в лидерскую роль. Опыт работы с ML инфраструктурой. Технические знания: SQL, PySpark, mlflow. Уверенные знания"
+ },
+ {
+  "vacancy": 87,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с облачными технологиями (AWS) Опыт построения автоматическ",
+  "context": " Python, Linux; Имеешь опыт инфраструктурный трансформаций; Опыт работы с облачными технологиями (AWS) Опыт построения автоматических конвейеров для моделей развертывания обучения (Airflow, M"
+ },
+ {
+  "vacancy": 87,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "троения автоматических конвейеров для моделей развертывания обучения (Airflow, MLflow, Kubeflow и т.д.) Умеешь работать в систем"
+ },
+ {
+  "vacancy": 87,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "удаленная",
+  "context": " до конца и показать результат. Условия: Работа в офисе или удаленная работа; Расширенная ДМС с первого рабочего дня; Оплата проф"
+ },
+ {
+  "vacancy": 87,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ДМС",
+  "context": ". Условия: Работа в офисе или удаленная работа; Расширенная ДМС с первого рабочего дня; Оплата профильных конференций, курс"
+ },
+ {
+  "vacancy": 87,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "курсов, профессиональной литературы; Партнерские программы (скидки на изучение английского языка Skyeng, частичная компенсация"
+ },
+ {
+  "vacancy": 88,
+  "kind": "missed",
+  "label": "skill",
+  "text": "GPU",
+  "context": "вания LLM на большом количестве данных на мощном кластере с GPU Построение пайплайна обработки данных и обучения LLM для пр"
+ },
+ {
+  "vacancy": 88,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 2 лет",
+  "context": "шению моделей Мы ожидаем: Опыт работы в роли Data Scientist от 2 лет Умение решать на практике NLP задачи с использованием LLM С"
+ },
+ {
+  "vacancy": 88,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DeepSpeed",
+  "context": "ом: Опыт работы с фреймворками исполнения LLM (HuggingFace, DeepSpeed , ONNX) Опыт использования векторных баз данных Опыт работы"
+ },
+ {
+  "vacancy": 88,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки на продукты экосистемы",
+  "context": "ду в других офисах Сбера по России Корпоративное обучение и скидки на продукты экосистемы Формат работы: офис (Кутузовский пр-т, 32к1)"
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "щном кластере с GPU Построение пайплайна обработки данных и обучения LLM для проведения A/B тестов в продуктах Организация проце"
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы в роли Data Scientist от 2 лет Умение решать на практике NL",
+  "context": "ваний и необходимых данных по улучшению моделей Мы ожидаем: Опыт работы в роли Data Scientist от 2 лет Умение решать на практике NLP задачи с использованием LLM Способность оценивать качество"
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с облачными решениями для запуска ИИ сервисов на GPU Англий",
+  "context": " оценивать качество полученного результата генеративных LLM Опыт работы с облачными решениями для запуска ИИ сервисов на GPU Английский язык на уровне чтения технической документации, профиль"
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "ИИ",
+  "context": "еративных LLM Опыт работы с облачными решениями для запуска ИИ сервисов на GPU Английский язык на уровне чтения техническо"
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с фреймворками исполнения LLM (HuggingFace",
+  "context": "ой документации, профильных ресурсов, форумов Будет плюсом: Опыт работы с фреймворками исполнения LLM (HuggingFace, DeepSpeed , ONNX) Опыт использования векторных баз данных "
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Apache Spark / pySpark Что предлагаем",
+  "context": ", DeepSpeed , ONNX) Опыт использования векторных баз данных Опыт работы с Apache Spark / pySpark Что предлагаем: Действительно интересные современные и значимые для бизнес"
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучению",
+  "context": "а Участие в конференциях и митапах по машинному и глубокому обучению (в Москве и др. городах), обмен опытом с крутыми коллегами "
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "есяцев в году в других офисах Сбера по России Корпоративное обучение и скидки на продукты экосистемы Формат работы: офис (Кутузо"
+ },
+ {
+  "vacancy": 88,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "ду в других офисах Сбера по России Корпоративное обучение и скидки на продукты экосистемы Формат работы: офис (Кутузовский пр-"
+ },
+ {
+  "vacancy": 95,
+  "kind": "missed",
+  "label": "skill",
+  "text": "GDS",
+  "context": "йте Озон Тревел, в частности, для минимизации использования GDS при поиске авиабилетов и предоставлении наиболее выгодных в"
+ },
+ {
+  "vacancy": 95,
+  "kind": "missed",
+  "label": "skill",
+  "text": "ООП",
+  "context": "идаем: Опыт работы с production ML. Отличное знание Python, ООП, основные библиотеки для анализа данных. Умение писать опти"
+ },
+ {
+  "vacancy": 95,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "HDFS",
+  "context": " точку мира. Наш стек : Python Hadoop: PySpark, Yarn, Hive. HDFS ML: XGBoost, CatBoost, LightGBM, PyTorch. Infra: AirFlow, G"
+ },
+ {
+  "vacancy": 95,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "ации в production: изучение статей поиск и обработка данных обучение и валидация моделей автоматизация расчётов поддержка produc"
+ },
+ {
+  "vacancy": 95,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с production ML",
+  "context": " наиболее выгодных вариантов для пользователей. Мы ожидаем: Опыт работы с production ML. Отличное знание Python, ООП, основные библиотеки для анали"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "собственный зал,",
+  "context": "ная команда профессионалов; · Расширенный социальный пакет: собственный зал, льготное кредитование, ДМС и другое условия · Оформление по"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготное кредитование",
+  "context": "ссионалов; · Расширенный социальный пакет: собственный зал, льготное кредитование, ДМС и другое условия · Оформление по ТК РФ; · Работа по см"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "собственный зал",
+  "context": "ная команда профессионалов; · Расширенный социальный пакет: собственный зал, льготное кредитование, ДМС и другое. Требования Чего мы жд"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготное кредитование",
+  "context": "ссионалов; · Расширенный социальный пакет: собственный зал, льготное кредитование, ДМС и другое. Требования Чего мы ждём от тебя: Имплементац"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "страхование жизни и здоровья для сотрудников (ДМС)",
+  "context": " высокие премии по результатам работы; подписка СберПрайм+; страхование жизни и здоровья для сотрудников (ДМС) и скидки на медицинскую страховку для родственников (после "
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки на медицинскую страховку для родственников",
+  "context": "райм+; страхование жизни и здоровья для сотрудников (ДМС) и скидки на медицинскую страховку для родственников (после испытательного срока); широкие возможности профессио"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготное кредитование",
+  "context": "ренних и внешних курсах, доступ к корпоративной библиотеке; льготное кредитование в Сбербанке – возможность пользоваться премиальными продукт"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "по ипотечным программам",
+  "context": "емиальными продуктами Банка на специальных условиях (в т.ч. по ипотечным программам); корпоративная пенсионная программа, основанная на паритет"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидок и привилегий от компаний-партнёров",
+  "context": "доход (после года работы); широкий спектр дисконт-программ, скидок и привилегий от компаний-партнёров; корпоративные и благотворительные мероприятия («Зелёный ма"
+ },
+ {
+  "vacancy": 98,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "оборудованный тренажёрами спортивный комплекс",
+  "context": " предлагают вкусные завтраки, обеды, кофе-пойнты, прекрасно оборудованный тренажёрами спортивный комплекс"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "pipeline",
+  "context": "ры. Обязанности Что нужно делать: Проектировать и создавать pipeline-ы обработки данных Подготавливать и наполнять витрины данны"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "сы работы с данными Чего мы ждём от тебя: - Имплементация и обучение новых state-of-the-art моделей генерации кода - Имеете опыт"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Docker",
+  "context": "е понимание Pytorch - Хорошие знания Python Будет плюсом: - Опыт работы с Docker, OpenShift, Jenkins Уверенные знания об архитектуре и работ"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ТК РФ",
+  "context": "ре и работе языков программирования условия · Оформление по ТК РФ; · Работа по смешанному графику: частично удаленно и в моск"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ТК РФ",
+  "context": "льготное кредитование, ДМС и другое условия · Оформление по ТК РФ; · Работа по смешанному графику: частично удаленно и в моск"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": " и другое. Требования Чего мы ждём от тебя: Имплементация и обучение новых state-of-the-art моделей генерации кода Имеете опыт о"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Docker",
+  "context": "ичное понимание Pytorch Хорошие знания Python Будет плюсом: Опыт работы с Docker, OpenShift, Jenkins Уверенные знания об архитектуре и работ"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "гибридный",
+  "context": "к с гибким началом рабочего дня; режим работы 5/2, возможен гибридный/офисный формат; достойный уровень оплаты труда (определяетс"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "страхование",
+  "context": " высокие премии по результатам работы; подписка СберПрайм+; страхование жизни и здоровья для сотрудников (ДМС) и скидки на медицинс"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ДМС",
+  "context": "а СберПрайм+; страхование жизни и здоровья для сотрудников (ДМС) и скидки на медицинскую страховку для родственников (после"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "райм+; страхование жизни и здоровья для сотрудников (ДМС) и скидки на медицинскую страховку для родственников (после испытател"
+ },
+ {
+  "vacancy": 98,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "; широкие возможности профессионального и карьерного роста; обучение и повышение квалификации в Корпоративном Университете Сберб"
+ },
+ {
+  "vacancy": 101,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготные условия кредитования и ипотеки",
+  "context": " жизненных ситуациях корпоративные мероприятия и активности льготные условия кредитования и ипотеки, скидки по программе СберПрайм+"
+ },
+ {
+  "vacancy": 101,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки по программе СберПрайм+",
+  "context": "иятия и активности льготные условия кредитования и ипотеки, скидки по программе СберПрайм+"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "CSI",
+  "context": "Брокера и интеграция с моделями Массперса: 5 моделей Модели CSI: обучение моделей для поиска аномалий (текст не соответству"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "ра и интеграция с моделями Массперса: 5 моделей Модели CSI: обучение моделей для поиска аномалий (текст не соответствует триггер"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "метрические методы, статистические методы, методы машинного обучения и другие методы при необходимости проводить исследования в "
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ских алгоритмов и методов, используемых в задачах машинного обучения, глубинного обучения, обучения с подкреплением, байесовских"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "одов, используемых в задачах машинного обучения, глубинного обучения, обучения с подкреплением, байесовских методов и прочих пер"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "льзуемых в задачах машинного обучения, глубинного обучения, обучения с подкреплением, байесовских методов и прочих перспективных"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": "SQL. Мы предлагаем: работу в современном офисе в г. Казани (IT-парк им.Б.Рамеева) формат работы обсуждается на собеседован"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "гибрид",
+  "context": "рмат работы обсуждается на собеседовании (офис в Казани или гибрид, мы работаем из региона присутствия) возможности в самореал"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "ощь в построении карьерного трека и менторинг корпоративное обучение, развитые профсообщества ежегодно индексируемая, стабильная"
+ },
+ {
+  "vacancy": 101,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "иятия и активности льготные условия кредитования и ипотеки, скидки по программе СберПрайм+"
+ },
+ {
+  "vacancy": 104,
+  "kind": "missed",
+  "label": "skill",
+  "text": "А/Б-эксперименты",
+  "context": "ирования; разрабатывать онлайн- и офлайн-метрики; проводить А/Б-эксперименты; анализировать ранжирование и смотреть в данные. Мы ждем, ч"
+ },
+ {
+  "vacancy": 104,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "расширенная программа ДМС: стоматология",
+  "context": "о во сколько приходит и уходит, главное — выполнять задачи; расширенная программа ДМС: стоматология, обследования, вызов врача на дом и многое другое, оплата 8"
+ },
+ {
+  "vacancy": 104,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "ДМС для супругов и детей",
+  "context": "я, вызов врача на дом и многое другое, оплата 80% стоимости ДМС для супругов и детей; высокий совокупный доход, премии каждые полгода для всех, "
+ },
+ {
+  "vacancy": 104,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ДМС",
+  "context": "и уходит, главное — выполнять задачи; расширенная программа ДМС: стоматология, обследования, вызов врача на дом и многое др"
+ },
+ {
+  "vacancy": 104,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ДМС",
+  "context": "я, вызов врача на дом и многое другое, оплата 80% стоимости ДМС для супругов и детей; высокий совокупный доход, премии кажд"
+ },
+ {
+  "vacancy": 112,
+  "kind": "missed",
+  "label": "skill",
+  "text": "АВ",
+  "context": "езы, как можно улучшить наш поиск, и проверять их (оффлайн, АВ, долгосрочный эффект на метриках); — обучать ML-модели, как"
+ },
+ {
+  "vacancy": 112,
+  "kind": "missed",
+  "label": "skill",
+  "text": "АВ",
+  "context": "еете опыт написания продакшн-кода; — понимаете как работает АВ и другие способы протестировать свои модели. Работа у нас —"
+ },
+ {
+  "vacancy": 112,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "частично удалённо",
+  "context": " обсудим на собеседовании. Наши команды продолжают работать частично удалённо: компания предоставляет мощное железо и необходимый софт дл"
+ },
+ {
+  "vacancy": 112,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "из дома",
+  "context": "ет мощное железо и необходимый софт для продуктивной работы из дома, есть возможность нерегулярно работать из Московского офиса"
+ },
+ {
+  "vacancy": 112,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": " решал. Мы ожидаем, что вы: — знаете, как работает машинное обучение (и как оно не работает тоже); — знаете хотя бы один мейнстр"
+ },
+ {
+  "vacancy": 112,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "манда профессионалов, готовых поддержать ваши инициативы; — обучение за счет компании: мы оплачиваем участие в российских и межд"
+ },
+ {
+  "vacancy": 112,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "медицинское страхование",
+  "context": "жно тут https://habrahabr.ru/company/avito/blog/335896/); — медицинское страхование (ДМС) начиная с первого рабочего дня; — прозрачная система "
+ },
+ {
+  "vacancy": 112,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "удалённо",
+  "context": "на собеседовании. Наши команды продолжают работать частично удалённо: компания предоставляет мощное железо и необходимый софт дл"
+ },
+ {
+  "vacancy": 113,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Postgres",
+  "context": "овка данных), Hadoop (Spark, Yarn, Hive, HDFS), Clickhouse, Postgres, Airflow, MLFlow. Кого мы ищем: Человека, который усилит на"
+ },
+ {
+  "vacancy": 113,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ликов / конверсий в заказ): у нас огромный объём данных для обучения и высокие нагрузки в рантайме. занимаемся большинством прод"
+ },
+ {
+  "vacancy": 113,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы над ML для рекламы",
+  "context": "екламы и задачам в Computational Advertising. Будет плюсом: Опыт работы над ML для рекламы. Опыт работы с высоконагруженными системами. Знание алгорит"
+ },
+ {
+  "vacancy": 113,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с высоконагруженными системами",
+  "context": " Advertising. Будет плюсом: Опыт работы над ML для рекламы. Опыт работы с высоконагруженными системами. Знание алгоритмов и структур данных. Мы предлагаем: Возмож"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "REST API",
+  "context": "ИМАТЬСЯ - Писать сервисы на Python, например: Многопоточный REST API На Flask, или автоматизировать выгрузку из базы (SQL) в дру"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "FTP",
+  "context": "и автоматизировать выгрузку из базы (SQL) в другую базу или FTP, с попутным преобразованием (ETL) - 30%. - Мониторинг (airf"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "cron",
+  "context": "попутным преобразованием (ETL) - 30%. - Мониторинг (airflow/cron) промышленных сервисов - 10%. - Анализ функционирования про"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "pgSQL",
+  "context": "атегориям задач. Желателен опыт работы с технологиями: SQL, pgSQL, Python (+Pandas, psycopg2, multiprocessing, PIL), Airflow,"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "multiprocessing",
+  "context": "боты с технологиями: SQL, pgSQL, Python (+Pandas, psycopg2, multiprocessing, PIL), Airflow, Cron, Flask, FTP, Linux (+bash, ssh), Kafka"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "PIL",
+  "context": "ми: SQL, pgSQL, Python (+Pandas, psycopg2, multiprocessing, PIL), Airflow, Cron, Flask, FTP, Linux (+bash, ssh), Kafka, Cli"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Cron",
+  "context": " Python (+Pandas, psycopg2, multiprocessing, PIL), Airflow, Cron, Flask, FTP, Linux (+bash, ssh), Kafka, ClickHouse, Java. 2"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "FTP",
+  "context": "das, psycopg2, multiprocessing, PIL), Airflow, Cron, Flask, FTP, Linux (+bash, ssh), Kafka, ClickHouse, Java. 2. Data scien"
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "ssh",
+  "context": "iprocessing, PIL), Airflow, Cron, Flask, FTP, Linux (+bash, ssh), Kafka, ClickHouse, Java. 2. Data scientist ЧЕМ ПРЕДСТОИТ "
+ },
+ {
+  "vacancy": 114,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Postgre SQL",
+  "context": "атов собственных исследований. Желательно: 1. Опыт работы с Postgre SQL. 2. Опыт работы с Grafana. 3. Опыт работы с Elasticsearch. "
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": "артПроект, создаем уникальные, востребованные и современные IT решения в двух ключевых направлениях: фото\\видео фиксации и"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "REST",
+  "context": "ИМАТЬСЯ - Писать сервисы на Python, например: Многопоточный REST API На Flask, или автоматизировать выгрузку из базы (SQL) в"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "API",
+  "context": "СЯ - Писать сервисы на Python, например: Многопоточный REST API На Flask, или автоматизировать выгрузку из базы (SQL) в дру"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ка пакетов для разворачивания сервисов с моделями машинного обучения (Python) на Linux серверах - 10%. Требования: Опыт в IT; На"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": "учения (Python) на Linux серверах - 10%. Требования: Опыт в IT; Наличие опыта работы по всем 5и категориям задач. Желателе"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыта работы по всем 5и категориям задач",
+  "context": "on) на Linux серверах - 10%. Требования: Опыт в IT; Наличие опыта работы по всем 5и категориям задач. Желателен опыт работы с технологиями: SQL, pgSQL, Python ("
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с технологиями",
+  "context": "Наличие опыта работы по всем 5и категориям задач. Желателен опыт работы с технологиями: SQL, pgSQL, Python (+Pandas, psycopg2, multiprocessing, PI"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Postgre SQL",
+  "context": "риятие результатов собственных исследований. Желательно: 1. Опыт работы с Postgre SQL. 2. Опыт работы с Grafana. 3. Опыт работы с Elasticsearch. "
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "SQL",
+  "context": "ственных исследований. Желательно: 1. Опыт работы с Postgre SQL. 2. Опыт работы с Grafana. 3. Опыт работы с Elasticsearch. "
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Grafana",
+  "context": " исследований. Желательно: 1. Опыт работы с Postgre SQL. 2. Опыт работы с Grafana. 3. Опыт работы с Elasticsearch. 4. Опыт работы с Clickhous"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Elasticsearch",
+  "context": " 1. Опыт работы с Postgre SQL. 2. Опыт работы с Grafana. 3. Опыт работы с Elasticsearch. 4. Опыт работы с Clickhouse. 5. Опыт работы с Linux. Приве"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Clickhouse",
+  "context": ". Опыт работы с Grafana. 3. Опыт работы с Elasticsearch. 4. Опыт работы с Clickhouse. 5. Опыт работы с Linux. Приветствуется: 1. Пройденные курс"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы с Linux",
+  "context": "пыт работы с Elasticsearch. 4. Опыт работы с Clickhouse. 5. Опыт работы с Linux. Приветствуется: 1. Пройденные курсы по анализу данных. 2. "
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": ", теории вероятности и мат. статистики. 8. Основы машинного обучения. 9. Основы моделирования баз данных. 10. Знание английского"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы над социально значимыми проектами",
+  "context": "о на уровне чтения технической документации. МЫ ПРЕДЛАГАЕМ: Опыт работы над социально значимыми проектами; Официальное трудоустройство в соответствии с ТК РФ с перво"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ТК РФ",
+  "context": "ыми проектами; Официальное трудоустройство в соответствии с ТК РФ с первого рабочего дня; Конкурентную заработную плату, ежем"
+ },
+ {
+  "vacancy": 114,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": "е питание; ДМС; Работу в стабильной и активно развивающейся IT-компании, где нет бюрократии, и все сотрудники знают друг д"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "CI",
+  "context": "о контента. Пишем на pytorch, делаем юнит-тесты, используем CI, Jenkins, Git, мёрж-реквесты и ревью — всё, что нужно для к"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "rabbitmq",
+  "context": ", Jenkins, GitLab, Jira; опыт работы с брокерами сообщений: rabbitmq, kafka; знание современных архитектур и моделей — рекуррент"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "BART",
+  "context": "нтные и свёрточные сети, современные языковые модели (BERT, BART, Т5 и т. п.), LLM (+ методов их тюнинга RLHF, Lora); знание"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Т5",
+  "context": "и свёрточные сети, современные языковые модели (BERT, BART, Т5 и т. п.), LLM (+ методов их тюнинга RLHF, Lora); знание кла"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "tf-idf",
+  "context": " знание классических методов —классические языковые модели, tf-idf, Skip-gram, CBoW, CRF, FSTs, HMM; опыт использования библио"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Skip-gram",
+  "context": "классических методов —классические языковые модели, tf-idf, Skip-gram, CBoW, CRF, FSTs, HMM; опыт использования библиотек — kenlm"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "CBoW",
+  "context": "х методов —классические языковые модели, tf-idf, Skip-gram, CBoW, CRF, FSTs, HMM; опыт использования библиотек — kenlm, tran"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "CRF",
+  "context": "дов —классические языковые модели, tf-idf, Skip-gram, CBoW, CRF, FSTs, HMM; опыт использования библиотек — kenlm, transform"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "FSTs",
+  "context": "классические языковые модели, tf-idf, Skip-gram, CBoW, CRF, FSTs, HMM; опыт использования библиотек — kenlm, transformers, n"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "HMM",
+  "context": "ческие языковые модели, tf-idf, Skip-gram, CBoW, CRF, FSTs, HMM; опыт использования библиотек — kenlm, transformers, nltk, "
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "kenlm",
+  "context": "-gram, CBoW, CRF, FSTs, HMM; опыт использования библиотек — kenlm, transformers, nltk, pyonmttok, vowpalwabbit, gensim и т.п."
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "pyonmttok",
+  "context": "; опыт использования библиотек — kenlm, transformers, nltk, pyonmttok, vowpalwabbit, gensim и т.п. Дополнительными плюсами будут "
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "skill",
+  "text": "vowpalwabbit",
+  "context": "льзования библиотек — kenlm, transformers, nltk, pyonmttok, vowpalwabbit, gensim и т.п. Дополнительными плюсами будут опыт участия в"
+ },
+ {
+  "vacancy": 117,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "можно работать удалённо",
+  "context": "седовании; есть ДМС и все классические IT-плюшки; еще у нас можно работать удалённо. Для нас важен специалист, а не его локация. Если хочешь ра"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "UGC",
+  "context": "заказчиков внутри нашей компании: Товары/услуги в продукте. UGC (user generated content). Поиск. Автоматическая валидация и"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "UGC",
+  "context": "варов, классификацией, модерацией, обнаружением аномалий. В UGC-задачах — извлечение фактов из отзывов компаний (aspect ext"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы над NLP-задачами от трех лет",
+  "context": "всё, что нужно для командной работы. Для работы потребуется опыт работы над NLP-задачами от трех лет; хорошее знание Python; опыт работы с PyTorch и/или TensorF"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с PyTorch и/или TensorFlow + NumPy",
+  "context": "работы над NLP-задачами от трех лет; хорошее знание Python; опыт работы с PyTorch и/или TensorFlow + NumPy, sklearn; опыт работы с инструментами разработки и CI/CD — "
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с инструментами разработки и CI/CD — Git",
+  "context": "n; опыт работы с PyTorch и/или TensorFlow + NumPy, sklearn; опыт работы с инструментами разработки и CI/CD — Git, Jenkins, GitLab, Jira; опыт работы с брокерами сообщений: "
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с брокерами сообщений",
+  "context": "трументами разработки и CI/CD — Git, Jenkins, GitLab, Jira; опыт работы с брокерами сообщений: rabbitmq, kafka; знание современных архитектур и моделей —"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "tf",
+  "context": " знание классических методов —классические языковые модели, tf-idf, Skip-gram, CBoW, CRF, FSTs, HMM; опыт использования би"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучению",
+  "context": "ыми плюсами будут опыт участия в соревнованиях по машинному обучению (Kaggle/Boosters.pro и т.п.). Почему у нас хорошо мы аккред"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Kaggle",
+  "context": "и будут опыт участия в соревнованиях по машинному обучению (Kaggle/Boosters.pro и т.п.). Почему у нас хорошо мы аккредитованна"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": "oosters.pro и т.п.). Почему у нас хорошо мы аккредитованная IT –компания; само собой, полностью белая зарплата, размер кот"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": "рой обсуждаем на собеседовании; есть ДМС и все классические IT-плюшки; еще у нас можно работать удалённо. Для нас важен сп"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "удалённо",
+  "context": " ДМС и все классические IT-плюшки; еще у нас можно работать удалённо. Для нас важен специалист, а не его локация. Если хочешь ра"
+ },
+ {
+  "vacancy": 117,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "гибридном",
+  "context": " важен специалист, а не его локация. Если хочешь работать в гибридном формате, у нас есть офисы в Москве, Санкт-Петербурге, два к"
+ },
+ {
+  "vacancy": 124,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Reporting Services",
+  "context": "учать ML-модели • Разрабатывать отчеты и дашборды (Power BI/Reporting Services) • Готовить ТЗ для дата-инженеров/бэкенд разработчиков Мы ж"
+ },
+ {
+  "vacancy": 124,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 2-х лет",
+  "context": "остроения моделей машинного обучения (как минимум линейных) от 2-х лет - обязательно! • Имеете опыт работы с нейронными сетями • В"
+ },
+ {
+  "vacancy": 124,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Reporting Services",
+  "context": "сли вы: • Знакомы с системами построения отчетов (Power BI, Reporting Services, Tableau, Qlick) • Имеете опыт работы с SQL"
+ },
+ {
+  "vacancy": 124,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Qlick",
+  "context": " построения отчетов (Power BI, Reporting Services, Tableau, Qlick) • Имеете опыт работы с SQL"
+ },
+ {
+  "vacancy": 124,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "ML",
+  "context": "Сейчас мы ищем аналитика ML проектов по оптимизации бизнеса Вам предстоит: • Проводить "
+ },
+ {
+  "vacancy": 124,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": " Мы ждем что Вы: • Имеете опыт построения моделей машинного обучения (как минимум линейных) от 2-х лет - обязательно! • Имеете о"
+ },
+ {
+  "vacancy": 124,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с нейронными сетями • Владеете python (pandas",
+  "context": "я (как минимум линейных) от 2-х лет - обязательно! • Имеете опыт работы с нейронными сетями • Владеете python (pandas, numpy, sklearn, catboost, lightgbm, pytorch, transformers,"
+ },
+ {
+  "vacancy": 124,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с SQL",
+  "context": "тов (Power BI, Reporting Services, Tableau, Qlick) • Имеете опыт работы с SQL"
+ },
+ {
+  "vacancy": 130,
+  "kind": "missed",
+  "label": "experience",
+  "text": "Опыт работы в digital маркетинге",
+  "context": "ание финансового эффекта внедренных DS моделей Требования - Опыт работы в digital маркетинге будет плюсом; - Владение Python (Tensorflow, Keras, PyTorch"
+ },
+ {
+  "vacancy": 130,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Spacy",
+  "context": "удет плюсом; - Владение Python (Tensorflow, Keras, PyTorch, Spacy, DeepPavlov, gensim, HuggingFace, Transformers, YoLo, OpenC"
+ },
+ {
+  "vacancy": 130,
+  "kind": "missed",
+  "label": "skill",
+  "text": "DeepPavlov",
+  "context": "юсом; - Владение Python (Tensorflow, Keras, PyTorch, Spacy, DeepPavlov, gensim, HuggingFace, Transformers, YoLo, OpenCV); - Умение"
+ },
+ {
+  "vacancy": 130,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "удаленка",
+  "context": " выше; Условия · график работы full time (смешанный: офис + удаленка); · Мотивирующая система оплаты труда; · Расширенный социал"
+ },
+ {
+  "vacancy": 130,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "корпоративные льготы",
+  "context": "ующая система оплаты труда; · Расширенный социальный пакет, корпоративные льготы (в т.ч. по внутренним программам кредитования и программам "
+ },
+ {
+  "vacancy": 130,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Многофункциональный спортивный зал (бесплатно)",
+  "context": "с в шаговой доступности от ст. Кутузовская (метро и МЦК); · Многофункциональный спортивный зал (бесплатно)."
+ },
+ {
+  "vacancy": 130,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "ными кампаниями и исследования данных (DataScience/Машинное обучение/Machine Learning). Вы будете работать в очень сильной, моти"
+ },
+ {
+  "vacancy": 130,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы в digital маркетинге будет плюсом",
+  "context": "ание финансового эффекта внедренных DS моделей Требования - Опыт работы в digital маркетинге будет плюсом; - Владение Python (Tensorflow, Keras, PyTorch, Spacy, Deep"
+ },
+ {
+  "vacancy": 132,
+  "kind": "missed",
+  "label": "experience",
+  "text": "5+ года",
+  "context": "е (техническое, компьютерные науки, статистика, математика) 5+ года опыта профессиональной разработки моделей машинного обучени"
+ },
+ {
+  "vacancy": 132,
+  "kind": "missed",
+  "label": "skill",
+  "text": "supervised",
+  "context": "ласти мат статистики и машинного обучения знание алгоритмов supervised и unsupervised Мы предлагаем: Конкурентную заработную плату"
+ },
+ {
+  "vacancy": 132,
+  "kind": "missed",
+  "label": "skill",
+  "text": "unsupervised",
+  "context": "тистики и машинного обучения знание алгоритмов supervised и unsupervised Мы предлагаем: Конкурентную заработную плату: оклад + преми"
+ },
+ {
+  "vacancy": 132,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "льготы",
+  "context": "х ситуациях. Хороший соцпакет (ДМС с первого месяца работы, льготы и скидки на фитнес, авиабилеты и др). Отпуск 33 дня. Дистан"
+ },
+ {
+  "vacancy": 132,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки на фитнес",
+  "context": "ях. Хороший соцпакет (ДМС с первого месяца работы, льготы и скидки на фитнес, авиабилеты и др). Отпуск 33 дня. Дистанционную работу на т"
+ },
+ {
+  "vacancy": 132,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Дистанционную работу",
+  "context": "льготы и скидки на фитнес, авиабилеты и др). Отпуск 33 дня. Дистанционную работу на территории РФ Отличный коллектив, высокий уровень компет"
+ },
+ {
+  "vacancy": 132,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "нный цикл ML-моделей) и делать это грамотно имплементация и обучение моделей машинного обучения исследование возможностей повыше"
+ },
+ {
+  "vacancy": 132,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ать это грамотно имплементация и обучение моделей машинного обучения исследование возможностей повышения эффективности прогнозны"
+ },
+ {
+  "vacancy": 132,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "5+ года опыта профессиональной разработки моделей машинного обучения уверенное знание python, sql, Linux- систем опыт практическ"
+ },
+ {
+  "vacancy": 132,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": " и др.) твердые знания в области мат статистики и машинного обучения знание алгоритмов supervised и unsupervised Мы предлагаем: "
+ },
+ {
+  "vacancy": 132,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "ях. Хороший соцпакет (ДМС с первого месяца работы, льготы и скидки на фитнес, авиабилеты и др). Отпуск 33 дня. Дистанционную р"
+ },
+ {
+  "vacancy": 132,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "нь компетенции коллег, постоянный обмен опытом. Возможность обучения за счет компании, участие во внутренних митапах и внешних к"
+ },
+ {
+  "vacancy": 140,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "матической статистики и теории вероятности; опыт написания, обучения, оптимизации моделей МО; желательно: знакомство с библиотек"
+ },
+ {
+  "vacancy": 140,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с инструментами командной разработки (git",
+  "context": " с библиотеками pytorch, transformers, sklearn, tensorflow; опыт работы с инструментами командной разработки (git, jira); опыт внедрения моделей машинного обучения в продакш"
+ },
+ {
+  "vacancy": 140,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "ой разработки (git, jira); опыт внедрения моделей машинного обучения в продакшн.​​​​​​ Условия: ​​​​​​​ Трудоустройство в соотве"
+ },
+ {
+  "vacancy": 140,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "Медицинское страхование",
+  "context": "сионального уровня кандидата Премии - по результатам работы Медицинское страхование (ДМС) Возможность профессионального развития и карьерного р"
+ },
+ {
+  "vacancy": 147,
+  "kind": "missed",
+  "label": "skill",
+  "text": "MSExcel",
+  "context": " Высшее техническое образование. Python, MSSQL, PostgreSQL, MSExcel, математическая статистика. Аналитический склад ума, высоки"
+ },
+ {
+  "vacancy": 147,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "ДМС со стоматологией",
+  "context": "едлагаем: Оформление в соответствии с законодательством РФ. ДМС со стоматологией. Пятидневная рабочая неделя с пн по пт, сб-вск - выходной. "
+ },
+ {
+  "vacancy": 147,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ДМС",
+  "context": "едлагаем: Оформление в соответствии с законодательством РФ. ДМС со стоматологией. Пятидневная рабочая неделя с пн по пт, сб"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Умение обучать модели",
+  "context": "атически, поставить правильную целевую функцию для моделей. Умение обучать модели (бустинги, регрессии) Умение описать модели метриками машин"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "skill",
+  "text": "AUC",
+  "context": "рессии) Умение описать модели метриками машинного обучения (AUC, logloss, MSE) python, XGBoost, CatBoost, DOCKER, CI/CD (ба"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "skill",
+  "text": "logloss",
+  "context": "и) Умение описать модели метриками машинного обучения (AUC, logloss, MSE) python, XGBoost, CatBoost, DOCKER, CI/CD (базовые зна"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "skill",
+  "text": "MSE",
+  "context": " описать модели метриками машинного обучения (AUC, logloss, MSE) python, XGBoost, CatBoost, DOCKER, CI/CD (базовые знания),"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "skill",
+  "text": "FAST API",
+  "context": "ереход от скор баллов к вероятностям) умение создавать API (FAST API) Контейнеризация (мы используем DOCKER) Загрузка и использо"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "skill",
+  "text": "FEAST",
+  "context": "а и использование любого key-value хранилища (мы используем FEAST на базе редиса) Что мы предлагаем: Работу в профессионально"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки на страховые продукты компании",
+  "context": "ся культура ЗОЖ; Отличный социальный пакет, включающий ДМС, скидки на страховые продукты компании, скидки от наших партнеров (туризм, фитнес и т.д.); Обеспеч"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки от наших партнеров",
+  "context": "кет, включающий ДМС, скидки на страховые продукты компании, скидки от наших партнеров (туризм, фитнес и т.д.); Обеспечение техникой для работы; Г"
+ },
+ {
+  "vacancy": 148,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "фитнес",
+  "context": "ховые продукты компании, скидки от наших партнеров (туризм, фитнес и т.д.); Обеспечение техникой для работы; Гибридный график "
+ },
+ {
+  "vacancy": 148,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "Обязанности: Построение, обучение, валидация моделей ML на табличных данных Бизнес-анализ мод"
+ },
+ {
+  "vacancy": 148,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "тинги, регрессии) Умение описать модели метриками машинного обучения (AUC, logloss, MSE) python, XGBoost, CatBoost, DOCKER, CI/C"
+ },
+ {
+  "vacancy": 148,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "API",
+  "context": "д от скор баллов к вероятностям) умение создавать API (FAST API) Контейнеризация (мы используем DOCKER) Загрузка и использо"
+ },
+ {
+  "vacancy": 148,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "рая готова делиться знаниями и опытом; Возможность внешнего обучения и прокачки твоих скиллов за счет Компании; Заботу о сотрудн"
+ },
+ {
+  "vacancy": 148,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "ся культура ЗОЖ; Отличный социальный пакет, включающий ДМС, скидки на страховые продукты компании, скидки от наших партнеров ("
+ },
+ {
+  "vacancy": 148,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "кет, включающий ДМС, скидки на страховые продукты компании, скидки от наших партнеров (туризм, фитнес и т.д.); Обеспечение тех"
+ },
+ {
+  "vacancy": 148,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "Гибридный",
+  "context": "в (туризм, фитнес и т.д.); Обеспечение техникой для работы; Гибридный график работы 5\\2 (гибкое начало дня с 8 до 10); Комфортный"
+ },
+ {
+  "vacancy": 151,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 5-ти лет",
+  "context": "разование (желательно техническое); опыт разработки моделей от 5-ти лет; хорошие знания и опыт практического применения теории веро"
+ },
+ {
+  "vacancy": 151,
+  "kind": "missed",
+  "label": "skill",
+  "text": "R",
+  "context": "еменных рядов; опыт разработки моделей на языках Python или R; знание основного инструментария стэка Python: Jupyter, Pan"
+ },
+ {
+  "vacancy": 151,
+  "kind": "missed",
+  "label": "skill",
+  "text": "R",
+  "context": ": Jupyter, Pandas, Scikit-learn, Statsmodels или аналогов в R; опыт работы с базами данных, владение языком запросов SQL;"
+ },
+ {
+  "vacancy": 151,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Apache Hadoop",
+  "context": "-менеджмента; преимуществом будет опыт работы с экосистемой Apache Hadoop (HDFS, Impala, Hive, Hue), опыт работы с фреймворком Apache"
+ },
+ {
+  "vacancy": 151,
+  "kind": "missed",
+  "label": "skill",
+  "text": "MLlib",
+  "context": "ive, Hue), опыт работы с фреймворком Apache Spark (Pyspark, MLlib, Spark SQL), знания финансовой математики, случайных процес"
+ },
+ {
+  "vacancy": 151,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Spark SQL",
+  "context": "e), опыт работы с фреймворком Apache Spark (Pyspark, MLlib, Spark SQL), знания финансовой математики, случайных процессов и стоха"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "езультатов, коммуникация результатов заказчику; поддержка и обучение коллег в команде; разработка поведенческих моделей досрочно"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": " статистики; знание основных алгоритмов и методов машинного обучение и анализа данных: линейные модели, ансамблевые методы, анал"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с базами данных",
+  "context": "upyter, Pandas, Scikit-learn, Statsmodels или аналогов в R; опыт работы с базами данных, владение языком запросов SQL; хорошие знания английского я"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы в Казначействах банков или подразделениях банков по управле",
+  "context": "ение языком запросов SQL; хорошие знания английского языка; опыт работы в Казначействах банков или подразделениях банков по управлению рисками банковской книги будет большим плюсом; знание фи"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с экосистемой Apache Hadoop (HDFS",
+  "context": "одуктов, финансового риска-менеджмента; преимуществом будет опыт работы с экосистемой Apache Hadoop (HDFS, Impala, Hive, Hue), опыт работы с фреймворком Apache Spark"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Apache",
+  "context": "-менеджмента; преимуществом будет опыт работы с экосистемой Apache Hadoop (HDFS, Impala, Hive, Hue), опыт работы с фреймворком"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Hadoop",
+  "context": "мента; преимуществом будет опыт работы с экосистемой Apache Hadoop (HDFS, Impala, Hive, Hue), опыт работы с фреймворком Apache"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с фреймворком Apache Spark (Pyspark",
+  "context": "боты с экосистемой Apache Hadoop (HDFS, Impala, Hive, Hue), опыт работы с фреймворком Apache Spark (Pyspark, MLlib, Spark SQL), знания финансовой математики, случайных"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "Spark",
+  "context": "e), опыт работы с фреймворком Apache Spark (Pyspark, MLlib, Spark SQL), знания финансовой математики, случайных процессов и с"
+ },
+ {
+  "vacancy": 151,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "SQL",
+  "context": "ыт работы с фреймворком Apache Spark (Pyspark, MLlib, Spark SQL), знания финансовой математики, случайных процессов и стоха"
+ },
+ {
+  "vacancy": 157,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "удаленка",
+  "context": "д: оклад и премия по результатам работы График работы: 5/2, удаленка или гибрид Заботу о здоровье сотрудников: программа ДМС Лич"
+ },
+ {
+  "vacancy": 157,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "по ипотечному кредиту",
+  "context": "в Индивидуальную материальную помощь (компенсация процентов по ипотечному кредиту, дополнительные социальные льготы) Программу корпоративных "
+ },
+ {
+  "vacancy": 157,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "социальные льготы",
+  "context": "компенсация процентов по ипотечному кредиту, дополнительные социальные льготы) Программу корпоративных скидок и привилегий: интернет, ТВ,"
+ },
+ {
+  "vacancy": 157,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Программу корпоративных скидок",
+  "context": "ов по ипотечному кредиту, дополнительные социальные льготы) Программу корпоративных скидок и привилегий: интернет, ТВ, сотовая связь, скидки от компан"
+ },
+ {
+  "vacancy": 157,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки от компаний-партнёров",
+  "context": "оративных скидок и привилегий: интернет, ТВ, сотовая связь, скидки от компаний-партнёров (отдых, покупки, обучение, спорт​​​​​​​ ​​​​​ ​​​"
+ },
+ {
+  "vacancy": 157,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "гибрид",
+  "context": "емия по результатам работы График работы: 5/2, удаленка или гибрид Заботу о здоровье сотрудников: программа ДМС Личностное раз"
+ },
+ {
+  "vacancy": 157,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "электронная библиотека, возможность прохождения бесплатного обучения и тренингов Индивидуальную материальную помощь (компенсация"
+ },
+ {
+  "vacancy": 157,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "оративных скидок и привилегий: интернет, ТВ, сотовая связь, скидки от компаний-партнёров (отдых, покупки, обучение, спорт​​​​​"
+ },
+ {
+  "vacancy": 157,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "отовая связь, скидки от компаний-партнёров (отдых, покупки, обучение, спорт​​​​​​​ ​​​​​ ​​​"
+ },
+ {
+  "vacancy": 159,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 3-х лет",
+  "context": ": Высшее техническое образование; Опыт управления проектами от 3-х лет; Опыт ведения проектов в области DS/ML; Системный подход, у"
+ },
+ {
+  "vacancy": 159,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "спортивные инициативы",
+  "context": "траховка от несчастных случаев; Корпоративные мероприятия и спортивные инициативы (футбол, волейбол, баскетбол); Изучение английского в офисе"
+ },
+ {
+  "vacancy": 159,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "тематической статистики и классических алгоритмов машинного обучения; Понимание принципов работы LLM. Условия работы: Работа в о"
+ },
+ {
+  "vacancy": 159,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "медицинское страхование",
+  "context": "е работодателем питание в офисе или кафе; ДМС (добровольное медицинское страхование) - различные варианты программ, страховка от несчастных слу"
+ },
+ {
+  "vacancy": 160,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 3 лет",
+  "context": "ификации: Опыт работы системным аналитиком с применением ML от 3 лет; Опыт разработки бизнес и системных требований; Понимание п"
+ },
+ {
+  "vacancy": 160,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "Навыки: Машинное обучение, Системный анализ, LLM. Квалификация: Middle. Специализации"
+ },
+ {
+  "vacancy": 160,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы системным аналитиком с применением ML от 3 лет",
+  "context": "ормулировать оптимальные решения. Ожидания от квалификации: Опыт работы системным аналитиком с применением ML от 3 лет; Опыт разработки бизнес и системных требований; Понимание п"
+ },
+ {
+  "vacancy": 160,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "кации, кластеризации, регрессии с помощью методов машинного обучения; Способность работать с массивами информации, выявлять в ни"
+ },
+ {
+  "vacancy": 160,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ТК РФ",
+  "context": "исе: улица Генерала Горбатова, 2; Официальное оформление по ТК РФ, полностью «белая» заработная плата, оплачиваемые отпуска и"
+ },
+ {
+  "vacancy": 160,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "медицинское страхование",
+  "context": "е работодателем питание в офисе или кафе; ДМС (добровольное медицинское страхование) - различные варианты программ, страховка от несчастных слу"
+ },
+ {
+  "vacancy": 162,
+  "kind": "missed",
+  "label": "experience",
+  "text": "≥1 год",
+  "context": "ематика\" Коммерческий опыт работы с анализом данных в ML/AI ≥1 год. Глубокое знание Python и библиотек для анализа данных (Pan"
+ },
+ {
+  "vacancy": 162,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "ДМС для ваших детей",
+  "context": "спитализация); 50% компенсация Онкострахования; Компенсация ДМС для ваших детей; Регулярная вакцинация от COVID-19 на территории офиса; Ски"
+ },
+ {
+  "vacancy": 162,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "Скидки на фитнес",
+  "context": "тей; Регулярная вакцинация от COVID-19 на территории офиса; Скидки на фитнес в ближайших фитнес-клубах; Парковка / вело парковка на терр"
+ },
+ {
+  "vacancy": 162,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "фитнес-клубах",
+  "context": " COVID-19 на территории офиса; Скидки на фитнес в ближайших фитнес-клубах; Парковка / вело парковка на территории БЦ; Кафе и столовая"
+ },
+ {
+  "vacancy": 162,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "feature engineering",
+  "context": "дение тестов и статистический анализ результатов. Участие в feature engineering и подготовке данных для обучения моделей. Мониторинг продук"
+ },
+ {
+  "vacancy": 162,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучения",
+  "context": "атов. Участие в feature engineering и подготовке данных для обучения моделей. Мониторинг продуктивности моделей в production (ac"
+ },
+ {
+  "vacancy": 162,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с анализом данных в ML/AI ≥1 год",
+  "context": "твенный интеллект\" или \"Прикладная математика\" Коммерческий опыт работы с анализом данных в ML/AI ≥1 год. Глубокое знание Python и библиотек для анализа данных (Pan"
+ },
+ {
+  "vacancy": 162,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "feature engineering",
+  "context": "нализа данных (Pandas, NumPy, SciPy). Опыт проведения EDA и feature engineering для ML-моделей. Навыки работы с SQL (сложные запросы, оконн"
+ },
+ {
+  "vacancy": 162,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": "хему профессионального и карьерного роста; Профессиональное обучение и возможность прохождения сертификации за счёт компании; Ин"
+ },
+ {
+  "vacancy": 162,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "ДМС",
+  "context": "спитализация); 50% компенсация Онкострахования; Компенсация ДМС для ваших детей; Регулярная вакцинация от COVID-19 на терри"
+ },
+ {
+  "vacancy": 162,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "Скидки",
+  "context": "тей; Регулярная вакцинация от COVID-19 на территории офиса; Скидки на фитнес в ближайших фитнес-клубах; Парковка / вело парков"
+ },
+ {
+  "vacancy": 179,
+  "kind": "missed",
+  "label": "skill",
+  "text": "А/Б-тестов",
+  "context": " обновление разметки при изменении старых; Дизайн и подсчёт А/Б-тестов; Объяснение и презентация результатов продукту. Мы ожидаем "
+ },
+ {
+  "vacancy": 179,
+  "kind": "missed",
+  "label": "experience",
+  "text": "от 2 года",
+  "context": " продукту. Мы ожидаем от тебя: Опыт в продуктовой аналитике от 2 года, рассматриваем кандидатов с опытом продуктовой или операцио"
+ },
+ {
+  "vacancy": 179,
+  "kind": "missed",
+  "label": "skill",
+  "text": "А/Б- тесты",
+  "context": "дизайнить метрики для экспериментов, рассчитывать несложные А/Б- тесты; Опыт работы в одной из BI систем (Tableau, PowerBI, Redash"
+ },
+ {
+  "vacancy": 179,
+  "kind": "missed",
+  "label": "skill",
+  "text": "Redash",
+  "context": " тесты; Опыт работы в одной из BI систем (Tableau, PowerBI, Redash и тд); Приносить и внедрять идеи через исследования продукт"
+ },
+ {
+  "vacancy": 179,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "скидки на еду",
+  "context": "митапы и обмен опытом; Программа лояльности Best Benefits – скидки на еду, спорт, обучение, развлечения и другие радости; Современное"
+ },
+ {
+  "vacancy": 179,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "спорт",
+  "context": "опытом; Программа лояльности Best Benefits – скидки на еду, спорт, обучение, развлечения и другие радости; Современное технич"
+ },
+ {
+  "vacancy": 179,
+  "kind": "missed",
+  "label": "conditionals",
+  "text": "спортинвентарь",
+  "context": " Комфортный офис: чай, кофе, фрукты, сладости, зоны отдыха, спортинвентарь; Живая корпоративная культура – как онлайн, так и офлайн: т"
+ },
+ {
+  "vacancy": 179,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "опыт работы с SQL и Python",
+  "context": "родуктовой или операционной аналитики; Обязательны знания и опыт работы с SQL и Python; Умение дизайнить метрики для экспериментов, рассчитывать н"
+ },
+ {
+  "vacancy": 179,
+  "kind": "spurious",
+  "label": "experience",
+  "text": "Опыт работы в одной из BI систем (Tableau",
+  "context": "трики для экспериментов, рассчитывать несложные А/Б- тесты; Опыт работы в одной из BI систем (Tableau, PowerBI, Redash и тд); Приносить и внедрять идеи через исс"
+ },
+ {
+  "vacancy": 179,
+  "kind": "spurious",
+  "label": "skill",
+  "text": "IT",
+  "context": "я продукта. Что мы предлагаем: Оформление в аккредитованную IT-компанию ; ДМС по истечению 6 месяцев работы; График 5/2 с "
+ },
+ {
+  "vacancy": 179,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "гибридно",
+  "context": "афик 5/2 с гибким началом рабочего дня. Работать можешь как гибридно , так и полностью удаленно ; Обучение за счёт компании: опл"
+ },
+ {
+  "vacancy": 179,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "Обучение",
+  "context": ". Работать можешь как гибридно , так и полностью удаленно ; Обучение за счёт компании: оплачиваем курсы, конференции, внутренние"
+ },
+ {
+  "vacancy": 179,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "скидки",
+  "context": "митапы и обмен опытом; Программа лояльности Best Benefits – скидки на еду, спорт, обучение, развлечения и другие радости; Совр"
+ },
+ {
+  "vacancy": 179,
+  "kind": "spurious",
+  "label": "conditionals",
+  "text": "обучение",
+  "context": " Программа лояльности Best Benefits – скидки на еду, спорт, обучение, развлечения и другие радости; Современное техническое осна"
+ }
+]

@@ -1,0 +1,13 @@
+date,name,model,split,threshold,train_frac,docs,strict_macro_f1,lenient_macro_f1,strict_micro_f1,strict_f1_skill,strict_f1_conditionals,strict_f1_experience,sec_per_doc,machine
+2026-12-06,rules,rules,dev,,,32,0.364,0.522,0.723,0.858,0.206,0.028,0.001,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,zero_shot,urchade/gliner_multi-v2.1,dev,0.5,,32,0.017,0.117,0.005,0.003,0.0,0.049,0.412,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,zero_shot_prompts,urchade/gliner_multi-v2.1,dev,0.3,,32,0.319,0.462,0.635,0.703,0.254,0.0,0.438,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,ft100,models/ft100,dev,0.5,1.0,32,0.815,0.888,0.908,0.946,0.61,0.889,0.529,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,ft100_t03,models/ft100,dev,0.3,,32,0.775,0.853,0.899,0.948,0.556,0.821,0.537,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,ft100_t07,models/ft100,dev,0.7,,32,0.799,0.865,0.91,0.949,0.565,0.882,0.627,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,ft25,models/ft25,dev,0.5,0.25,32,0.705,0.754,0.864,0.914,0.361,0.839,0.503,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,ft50,models/ft50,dev,0.5,0.5,32,0.723,0.788,0.871,0.923,0.423,0.824,0.612,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,rules_FINAL,rules,test,,,34,0.358,0.525,0.718,0.871,0.179,0.025,0.002,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,zero_shot_FINAL,urchade/gliner_multi-v2.1,test,0.5,,34,0.009,0.075,0.022,0.026,0.0,0.0,0.623,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,zero_shot_prompts_FINAL,urchade/gliner_multi-v2.1,test,0.3,,34,0.298,0.353,0.627,0.693,0.2,0.0,0.686,macOS-26.7.3-arm64-arm-64bit
+2026-12-06,ft100_FINAL,models/ft100,test,0.5,1.0,34,0.859,0.896,0.902,0.923,0.735,0.919,0.628,macOS-26.7.3-arm64-arm-64bit

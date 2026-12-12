@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vacancy NET</title>
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>Vacancy NET</h1>
+    <h2>Поиск вакансий DS / ML</h2>
+    <p class="sub" id="sub">Отметьте свои навыки, опыт и важные условия</p>
+  </header>
+
+  <div class="layout">
+    <section class="panel">
+      <h2>Мои навыки</h2>
+      <input type="text" id="skillSearch" placeholder="Найти навык или библиотеку (например, pandas, pytorch, scrum)...">
+      <div class="skills-scroll" id="skillGroups"><span class="sub">загрузка…</span></div>
+    </section>
+
+    <section class="panel exp-panel">
+      <p class="lb">Мой опыт</p>
+      <select id="exp">
+        <option value="">любой</option>
+        <option value="0">без опыта</option>
+        <option value="1">1 год</option>
+        <option value="2">2 года</option>
+        <option value="3">3 года</option>
+        <option value="5">5 лет</option>
+      </select>
+      <p class="hint">Показываем вакансии, где требуется не больше этого опыта; вакансии без требований к опыту подходят всем.</p>
+
+      <p class="lb">Условия, которые важны</p>
+      <div class="conds" id="conds"></div>
+
+      <button class="btn" id="go">Показать вакансии</button>
+      <div class="error" id="searchError"></div>
+    </section>
+  </div>
+
+  <p class="found" id="found"></p>
+  <div id="results"></div>
+  <div class="more-wrap"><button class="btn ghost" id="more" hidden>Показать ещё</button></div>
+
+  <section class="panel extract-panel">
+    <h2>Проверить модель на своём тексте</h2>
+    <p class="legend"><mark class="skill">навык</mark> <mark class="conditionals">условие</mark> <mark class="experience">опыт</mark></p>
+    <textarea id="text" placeholder="Вставьте текст вакансии…"></textarea>
+    <button class="btn" id="extract">Извлечь</button>
+    <div id="extracted"></div>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

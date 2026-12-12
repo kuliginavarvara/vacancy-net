@@ -1,0 +1,118 @@
+{
+ "args": {
+  "model": "urchade/gliner_multi-v2.1",
+  "name": "zero_shot_prompts_FINAL",
+  "data": "data/labelstudio_all.json",
+  "splits": "data/splits.json",
+  "split": "test",
+  "threshold": 0.3,
+  "frac": "",
+  "prompts": "skill=программа, библиотека или технология;conditionals=льгота или условие работы;experience=требуемый опыт работы"
+ },
+ "metrics": {
+  "strict": {
+   "skill": {
+    "precision": 0.832,
+    "recall": 0.595,
+    "f1": 0.693,
+    "tp": 346,
+    "fp": 70,
+    "fn": 236
+   },
+   "conditionals": {
+    "precision": 0.344,
+    "recall": 0.141,
+    "f1": 0.2,
+    "tp": 11,
+    "fp": 21,
+    "fn": 67
+   },
+   "experience": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 11,
+    "fn": 20
+   },
+   "all": {
+    "precision": 0.778,
+    "recall": 0.525,
+    "f1": 0.627,
+    "tp": 357,
+    "fp": 102,
+    "fn": 323
+   },
+   "macro": {
+    "precision": 0.392,
+    "recall": 0.245,
+    "f1": 0.298
+   }
+  },
+  "lenient": {
+   "skill": {
+    "precision": 0.856,
+    "recall": 0.612,
+    "f1": 0.713,
+    "tp": 356,
+    "fp": 60,
+    "fn": 226
+   },
+   "conditionals": {
+    "precision": 0.375,
+    "recall": 0.154,
+    "f1": 0.218,
+    "tp": 12,
+    "fp": 20,
+    "fn": 66
+   },
+   "experience": {
+    "precision": 0.182,
+    "recall": 0.1,
+    "f1": 0.129,
+    "tp": 2,
+    "fp": 9,
+    "fn": 18
+   },
+   "all": {
+    "precision": 0.806,
+    "recall": 0.544,
+    "f1": 0.65,
+    "tp": 370,
+    "fp": 89,
+    "fn": 310
+   },
+   "macro": {
+    "precision": 0.471,
+    "recall": 0.289,
+    "f1": 0.353
+   }
+  }
+ },
+ "confusion": {
+  "skill": {
+   "skill": 358,
+   "conditionals": 0,
+   "experience": 2,
+   "—": 222
+  },
+  "conditionals": {
+   "skill": 3,
+   "conditionals": 12,
+   "experience": 0,
+   "—": 63
+  },
+  "experience": {
+   "skill": 0,
+   "conditionals": 0,
+   "experience": 2,
+   "—": 18
+  },
+  "—": {
+   "skill": 55,
+   "conditionals": 20,
+   "experience": 7,
+   "—": 0
+  }
+ }
+}
