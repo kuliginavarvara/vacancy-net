@@ -1,6 +1,6 @@
 // Адрес API. Пусто = тот же сервер, что отдал страницу.
 // Если открываете страницу отдельно (python -m http.server 3000), впишите "http://127.0.0.1:8000".
-const API = "";
+const API = "https://diffuser-cloning-primate.ngrok-free.dev";
 const VISIBLE = 10;          // сколько навыков группы видно сразу, остальные за кнопкой «+N»
 const OTHER_VISIBLE = 24;    // то же для группы «Другое»
 const MAX_CHIPS = 14;        // сколько навыков вакансии показывать на карточке
@@ -28,8 +28,9 @@ function highlight(text, ents) {
   return out + esc(chars.slice(pos).join(""));
 }
 
-async function api(url, opts) {
-  const r = await fetch(API + url, opts);
+async function api(url, opts = {}) {
+  const headers = { "ngrok-skip-browser-warning": "true", ...(opts.headers || {}) };
+  const r = await fetch(API + url, { ...opts, headers });
   const data = await r.json();
   if (!r.ok) throw new Error(data.message || "Ошибка сервера");
   return data;
